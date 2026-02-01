@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-outfit);
+}
+
+body {
+  font-family: var(--font-sans), Arial, Helvetica, sans-serif;
+  @apply bg-zinc-950 text-zinc-100 antialiased;
+}
+
+html {
+  scroll-behavior: smooth;
+}
